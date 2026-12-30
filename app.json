@@ -1,5 +1,10 @@
 {
   "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "6e62ffb6-54ac-4f18-b7e0-6dc27dfd2e74"
+      }
+    },
     "name": "GraveFinder",
     "slug": "GraveFinder",
     "version": "1.0.0",
@@ -11,6 +16,7 @@
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.gravefinder.sanmartin",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

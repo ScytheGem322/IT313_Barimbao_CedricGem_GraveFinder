@@ -34,8 +34,11 @@ export default function AppTabs() {
 }
 
 export function TabButton({ children, isFocused, ...props }: TabTriggerSlotProps) {
+  // Expo Router's web slot props include a component ref type that differs from
+  // React Native's Pressable ref. The trigger only needs the standard press props.
+  const pressableProps = props as unknown as React.ComponentProps<typeof Pressable>;
   return (
-    <Pressable {...props} style={({ pressed }) => pressed && styles.pressed}>
+    <Pressable {...pressableProps} style={({ pressed }) => pressed && styles.pressed}>
       <ThemedView
         type={isFocused ? 'backgroundSelected' : 'backgroundElement'}
         style={styles.tabButtonView}>
